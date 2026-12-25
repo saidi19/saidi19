@@ -2,13 +2,12 @@
 
 ## Hi, I’m Afnan
 
-I build iOS apps and tools for Swift developers. I also work on training language models from scratch.
+I build iOS apps and developer tools. I also work on training language models from scratch.
 
-### [SwiftGuard](https://github.com/saidi19/swiftguard)
+### Developer tools
 
-A cached ZIP can hide a broken Swift package until someone tries a clean build. I built SwiftGuard to compare the checksums in `Package.swift` with the digests GitHub publishes for release files.
-
-[Try it with LiveKit](https://saidi19.github.io/swiftguard/#repo=livekit%2Fclient-sdk-swift-xcframework&ref=2.20.1) · [Use the GitHub Action](https://github.com/marketplace/actions/swiftguard-swiftpm-checksum-checker) · [Get the CLI](https://github.com/saidi19/swiftguard/releases/latest)
+- **[SwiftGuard](https://github.com/saidi19/swiftguard)** — Checks SwiftPM binary checksums and inspects XCFramework archives.
+- **[PackTrellis](https://github.com/saidi19/packtrellis)** — Checks npm tarballs and shows which packages to publish first.
 
 ### Other projects
 
